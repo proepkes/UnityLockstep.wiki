@@ -15,4 +15,6 @@ ID: Primary index, only for local stuff, used by services to identify the entity
 
 GameID & PlayerID: Unique in combination 
 
+If a player executes a command he has to reference the GameID. The playerID will be automatically added by the core and distributed to other players.
+
 q.e.d.
