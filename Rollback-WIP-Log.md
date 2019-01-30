@@ -10,7 +10,9 @@ An entity is described not only with a single ID but with PlayerId+ID
 So there can be multiple entities with ID 123 but it is possible to distinguish between them with the playerId.
 
 To make things even more complicated we will have 3 IDs in the end:
+
 ID: Primary index, only for local stuff, used by services to identify the entity
+
 GameID & PlayerID: Unique in combination 
 
 q.e.d.
