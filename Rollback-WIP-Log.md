@@ -18,3 +18,11 @@ ID & OwnerID: Unique in combination
 If a command does not specify an OwnerId, the commanders id will be used. The CommanderID will be automatically added by the core and distributed to other players.
 
 q.e.d.
+
+
+---
+
+Part 2:
+Rollback is done by creating a shadow-entity for each entity that changed during a frame. A rollback then is just accomplished by replacing the entity-components with the shadow-components. While the rollback is done pretty fast, this solution does not scale because there will be a large amount of shadows the more units there are.
+
+Solution (WIP): Shadows will only be created for the last valid frame (so one frame before we start predicting). Rollback is then done by reverting to to the 'shadow-frame' and re-simulate with the given input.
