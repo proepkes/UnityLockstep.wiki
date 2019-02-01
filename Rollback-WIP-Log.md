@@ -23,6 +23,6 @@ q.e.d.
 ---
 
 Part 2:
-Rollback is done by creating a shadow-entity for each entity that changed during a frame. A rollback then is just accomplished by replacing the entity-components with the shadow-components. While the rollback is done pretty fast, this solution does not scale because there will be a large amount of shadows the more units there are.
+Rollback is done by creating a shadow-entity for each entity that changed during a frame. A rollback then is just accomplished by replacing the entity-components with the shadow-components. While the rollback is done pretty fast, this solution does not scale because there will be a large amount of shadows the more units there are. Moving 100 Units in every frame for 10 frames will result in 10000 shadows...
 
 Solution (WIP): Shadows will only be created for the last valid frame (so one frame before we start predicting). Rollback is then done by reverting to to the 'shadow-frame' and re-simulate with the given input.
