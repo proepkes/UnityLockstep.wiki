@@ -7,7 +7,7 @@ The problem with the current state is the handling of entity-ids. Currently ever
 
 Current Solution: 
 An entity is described not only with a single ID but with OwnerId+ID
-So there can be multiple entities with ID 123 but it is possible to distinguish between them with the OwnerId.
+So there can be multiple entities with ID 123 but it is possible to distinguish between them with the OwnerId. The order of new entities per owner is deterministic because the input is the same for all clients.
 
 To make things even more complicated we will have 3 IDs in the end:
 
