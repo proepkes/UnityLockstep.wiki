@@ -1,4 +1,4 @@
-In the Unity project there is an entity-database which contains the prefabs that exist in the simulation. The following steps are made when a spawn-command is issued by an actor:
+In the Unity project there is an entity-database which contains all spawnable prefabs that exist in the simulation. The following steps are made when a spawn-command is issued by an actor:
 
 1) the spawn command sets which entity should be spawned by calling AddDatabaseEntityID on the inputEntity
 
